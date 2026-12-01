@@ -38,9 +38,9 @@ Latest: Sanjay, V., “[Singularities in Soft Matter Systems](https://doi.org/10
 
 <!--START_SECTION:latest-repo-->
 
-### [bview&#45;local&#45;client](https://github.com/comphy-lab/bview-local-client)
+### [Viscoelastic&#45;Worthington&#45;jets&#45;and&#45;droplets&#45;produced&#45;by&#45;bursting&#45;bubbles](https://github.com/comphy-lab/Viscoelastic-Worthington-jets-and-droplets-produced-by-bursting-bubbles)
 
-Self&#45;contained&#44; offline&#45;capable local server for the Basilisk View client · JavaScript · ⭐ 1
+Viscoelastic Worthington jets &#38; droplets produced by bursting bubbles · C · ⭐ 4
 
 <!--END_SECTION:latest-repo-->
 
