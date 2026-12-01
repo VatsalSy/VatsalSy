@@ -62,11 +62,11 @@ Open to research collaborations, PhD/postdoc inquiries, and discussion of fluid 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#201](https://github.com/VatsalSy/qcc-lsp/pull/201#issuecomment-6768000862) in [VatsalSy/qcc-lsp](https://github.com/VatsalSy/qcc-lsp)
-2. 🗣 Commented on [#200](https://github.com/VatsalSy/qcc-lsp/pull/200#issuecomment-6767973295) in [VatsalSy/qcc-lsp](https://github.com/VatsalSy/qcc-lsp)
-3. 🗣 Commented on [#197](https://github.com/VatsalSy/qcc-lsp/pull/197#issuecomment-6767972926) in [VatsalSy/qcc-lsp](https://github.com/VatsalSy/qcc-lsp)
-4. 🗣 Commented on [#182](https://github.com/VatsalSy/qcc-lsp/pull/182#issuecomment-6767997660) in [VatsalSy/qcc-lsp](https://github.com/VatsalSy/qcc-lsp)
-5. 🗣 Commented on [#193](https://github.com/VatsalSy/qcc-lsp/pull/193#issuecomment-6767967467) in [VatsalSy/qcc-lsp](https://github.com/VatsalSy/qcc-lsp)
+1. 🎉 Merged PR [#61](https://github.com/comphy-lab/VatsalSy-website/pull/61) in [comphy-lab/VatsalSy-website](https://github.com/comphy-lab/VatsalSy-website)
+2. 🎉 Merged PR [#60](https://github.com/comphy-lab/VatsalSy-website/pull/60) in [comphy-lab/VatsalSy-website](https://github.com/comphy-lab/VatsalSy-website)
+3. 🎉 Merged PR [#168](https://github.com/comphy-lab/comphy-lab.github.io/pull/168) in [comphy-lab/comphy-lab.github.io](https://github.com/comphy-lab/comphy-lab.github.io)
+4. ❌ Closed PR [#18](https://github.com/VatsalSy/Vatsal_CV/pull/18) in [VatsalSy/Vatsal_CV](https://github.com/VatsalSy/Vatsal_CV)
+5. 🎉 Merged PR [#14](https://github.com/comphy-lab/CoMPhy-Lab-Blogs/pull/14) in [comphy-lab/CoMPhy-Lab-Blogs](https://github.com/comphy-lab/CoMPhy-Lab-Blogs)
 <!--END_SECTION:activity-->
 
 ## Metrics
